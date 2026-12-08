@@ -1,0 +1,1 @@
+# Fcitx5_Wetype_Theme
